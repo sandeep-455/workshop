@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home Page</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #4facfe;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-weight: bold;
+    }
+
+    /* Hero section */
+    .hero {
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+    }
+
+    /* Content section */
+    .content {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      flex: 1;
+      min-width: 250px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    button {
+      background: #4facfe;
+      border: none;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #3a8fd8;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="logo">MyWebsite</div>
+    <div>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#" onclick="logout()">Logout</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Welcome to the Home Page</h1>
+    <p>This is a simple sample homepage using HTML, CSS & JavaScript</p>
+    <button onclick="showMessage()">Click Me</button>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+    <h2>Features</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Fast</h3>
+        <p>Simple and fast loading homepage design.</p>
+      </div>
+      <div class="card">
+        <h3>Responsive</h3>
+        <p>Works on desktop and mobile screens.</p>
+      </div>
+      <div class="card">
+        <h3>Easy</h3>
+        <p>Easy to understand and customize.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2026 MyWebsite. All rights reserved.
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("Welcome! This is a sample home page.");
+    }
+
+    function logout() {
+      alert("Logged out successfully!");
+      // window.location.href = "login.html"; // optional
+    }
+  </script>
+
+</body>
+</html>
